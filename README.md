@@ -1,5 +1,6 @@
 # KV-PF-Self-Titled
-A collaboration with the amazing [glitterphonia/kat](https://github.com/glitterphonia)!! This font could've never happened without her. EVERYONE SAY THANK U KAT. 
+A collaboration with the amazing [glitterphonia/kat](https://github.com/glitterphonia)!! This font could've never happened without her. EVERYONE SAY THANK U KAT.\
+\
 <img width="1080" height="2849" alt="KV PV Self Titled Specimen Poster" src="https://github.com/user-attachments/assets/59994896-3b2f-471b-a913-7ef455bbd726" />
 # ABOUT VARIABLE AXIS
 The variable font file only comes with one pre-defined style. The variable axis is only there as a secondary option in case the end user finds the tall ascenders unsuitable.
@@ -9,5 +10,6 @@ A font based on custom letter created by AUTHENTIC Type Foundry for Charli XCX i
 Not endorsed, affiliated with or sponsored by AUTHENTIC Type Foundry, Charli XCX, her team or Atlantic Records. This is a fan-made recreation.\
 This font is licensed under the SIL Open Font License, Version 1.1.\
 No AI was used.\
+Static font files generated with [Dinamo Font Gauntlet](https://fontgauntlet.com/).\
 Made with luv by Partyfish & Glitterphonia <3\
 🐟🐠
