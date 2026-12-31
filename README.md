@@ -1,7 +1,8 @@
 # KV-PF-Self-Titled
 A collaboration with the amazing [glitterphonia/kat](https://github.com/glitterphonia)!! This font could've never happened without her. EVERYONE SAY THANK U KAT.\
 \
-<img width="1080" height="2849" alt="KV PV Self Titled Specimen Poster" src="https://github.com/user-attachments/assets/59994896-3b2f-471b-a913-7ef455bbd726" />
+KAT PLS PUT YOUR POSTER HERE
+
 # ABOUT VARIABLE AXIS
 The variable font file only comes with one pre-defined style. The variable axis is only there as a secondary option in case the end user finds the tall ascenders unsuitable.
 
@@ -12,4 +13,6 @@ This font is licensed under the SIL Open Font License, Version 1.1.\
 No AI was used.\
 Static font files generated with [Dinamo Font Gauntlet](https://fontgauntlet.com/).\
 Made with luv by Partyfish & glitterphonia <3\
-🐟🐠
+🐟🐠\
+\
+<img width="1080" height="2667" alt="KV PV Self Titled Specimen Poster" src="https://github.com/user-attachments/assets/c7646300-add6-4cef-9daf-32b72c0992c0" />
