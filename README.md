@@ -1,7 +1,8 @@
 # KV-PF-Self-Titled
 A collaboration with the amazing [glitterphonia/kat](https://github.com/glitterphonia)!! This font could've never happened without her. EVERYONE SAY THANK U KAT.\
 \
-KAT PLS PUT YOUR POSTER HERE
+<img width="694" height="1080" alt="sample picture" src="https://github.com/user-attachments/assets/dbf9931a-9ee8-40eb-ad1d-b048ad057ffd" />
+
 
 # ABOUT VARIABLE AXIS
 The variable font file only comes with one pre-defined style. The variable axis is only there as a secondary option in case the end user finds the tall ascenders unsuitable.
