@@ -6,10 +6,10 @@ A collaboration with the amazing [glitterphonia/kat](https://github.com/glitterp
 The variable font file only comes with one pre-defined style. The variable axis is only there as a secondary option in case the end user finds the tall ascenders unsuitable.
 
 # INFO
-A font based on custom letter created by AUTHENTIC Type Foundry for Charli XCX in 2019.\
+A font based on custom lettering created by AUTHENTIC Type Foundry for Charli XCX in 2019.\
 Not endorsed, affiliated with or sponsored by AUTHENTIC Type Foundry, Charli XCX, her team or Atlantic Records. This is a fan-made recreation.\
 This font is licensed under the SIL Open Font License, Version 1.1.\
 No AI was used.\
 Static font files generated with [Dinamo Font Gauntlet](https://fontgauntlet.com/).\
-Made with luv by Partyfish & Glitterphonia <3\
+Made with luv by Partyfish & glitterphonia <3\
 🐟🐠
